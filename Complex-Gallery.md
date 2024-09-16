@@ -24,14 +24,32 @@ You signify tags are part of groups by adding their group label in front of the 
 `[groupLabel]-[Tag]`   
 dashes should only be used to set tag groups, use `_` to separate words in tags
 5) once You are satisfied with your changes click Save an you should be done setting up the directory.
+
 ### Setting up Tag Presets and Tag Groups
 click the `Settings` button in the top right of the window.
-![image](https://github.com/user-attachments/assets/e5e788fa-a042-42f5-b926-f1060040a43c)
+![image](https://github.com/user-attachments/assets/2dee995f-c1bf-4a3f-ab16-0184c8a9e6d4)
+
 #### Tag Presets
-Tag presets have to be formatted as such:   
+Tag presets have to be formatted as such: 
+`[Preset Name]:[Tags][Newline]`  
+Example:
 `[Preset Name]:tag1,tag2,tag3[Newline]`   
 `[Preset Name2]:tag1,tag4,m-tag5`   
-The preset name can have spaces, but the tags in it have to follow the same rules as the normal tag editor.
+> The preset name can have spaces, but the tags in it have to follow the same rules as the normal tag editor.  
+> You cannot have duplicate tag names.   
+> Tag presets are saved in the `FILES.json` that everyting else is saved in
+
+#### Tag Groups   
+Tag groups are to formatted as such:   
+`[Group Name]:[Group Label]`   
+Example:   
+`Character:c`   
+`Meta:m`   
+> The preset name can have spaces, but the tags in it have to follow the same rules as the normal tag editor.  
+> You cannot have duplicate Group Names.   
+> You cannot have duplicate Group Labels. 
+> Tag presets are saved in the `FILES.json` that everyting else is saved in
+
 
 
 
