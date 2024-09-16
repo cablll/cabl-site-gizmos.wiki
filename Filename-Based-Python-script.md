@@ -1,6 +1,7 @@
 if u want to use the Gallery Editor Executable click below
 [[Gallery Editor Executable|Gallery Editor Executable]]  
 
+# Filename Based Python script
 I Found it easier to put SettingUpGalleries.py in the base directory of the site so inputting the filepath is easier.  
    
 open SettingUpGalleries.py and add the path relative from SettingUpGalleries.py to the directory that you want to display as a gallery, to the dirs Array on line 35.   
