@@ -1,7 +1,8 @@
 This repo is just A simple way to setup a simple image gallery on a personal website or someting.   
 [example](https://cabl.rodeo/Real/R_Art)
 
-It just makes it easier for your to add a directory of files to a webpage,  
+It just makes it easier for your to add a directory of image/video files to a webpage,   
+Currently supports : `.png , .jpg , .gif , .webm , .mp4`  files
 
 
 # Setting up the Gallery Directory
