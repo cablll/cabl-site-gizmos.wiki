@@ -74,5 +74,5 @@ the file has to be formated Like this or else the scrypt will not index it:
 
 #### Edit Tag Groups   
 Edit the `tagGroups` dictionary variable on line 42,  
-with the format : `"[Group Name]":"[Group Label]"`
+with the format : `"[Group Name]":"[Group Label]"`   
 ![image](https://github.com/user-attachments/assets/83ace034-b0fb-4dd2-8b93-6d760ec88f43)
