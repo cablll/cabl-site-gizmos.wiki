@@ -1,4 +1,4 @@
-if u want to use the Gallery Editor Executable click below
+if u want to use the Gallery Editor Executable click below   
 [[Gallery Editor Executable|Gallery Editor Executable]]  
 
 # Filename Based Python script
