@@ -22,3 +22,9 @@ the file has to be formated Like this or else the scrypt will not index it:
 Edit the `tagGroups` dictionary variable on line 42,  
 with the format : `"[Group Name]":"[Group Label]"`   
 ![image](https://github.com/user-attachments/assets/83ace034-b0fb-4dd2-8b93-6d760ec88f43)
+> The Group name can have spaces, but the tags in it have to follow the same rules as the normal tag editor.  
+>    !Group Names with spaces cannot be styled with css, Names with `_` instead of spaces will be able to be styled with css.!    
+>
+> You cannot have duplicate Group Names.   
+> You cannot have duplicate Group Labels. 
+> Tag presets are saved in the `FILES.json` that everyting else is saved in
