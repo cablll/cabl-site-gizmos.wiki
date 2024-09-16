@@ -20,8 +20,11 @@ FILES.txt will be writen to the given directory.
 # Setup in the html page   
 1) Put Gallery.css and Gallery.js wherever you want to put them for your particular website
 2) In the page you want to put the Gallery, put `<link href="[Path to Gallery.css]" rel="stylesheet" type="text/css" media="all">` in the header section of the page and put `<script type = "text/javascript" src="[Path to Gallery.js]" ></script>` in the script section of the header.
-3) put ```<div class="grid-container"  id="pics"> </div>   
-        <script> displayFiles('[Filepath to a directory with a FILES.txt file in it]') </script>``` Where ever  you want the gallery to display
+3) put 
+> `<div class="grid-container"  id="pics"> </div>`    
+> `<script> displayFiles('[Filepath to a directory with a FILES.txt file in it]') </script>`   
+ 
+Where ever  you want the gallery to display   
 ![image](https://github.com/user-attachments/assets/67dbe7be-4e62-488a-8f89-a522f8a9adb2)
 
 
