@@ -1,5 +1,3 @@
-# Simple Gallery display script
-
 This repo is just A simple way to setup a simple image gallery on a personal website or someting.   
 [example](https://cabl.rodeo/Real/R_Art)
 
