@@ -13,3 +13,5 @@ The instructions for actuall making the json file are kinda long so if u want to
 [[Gallery Editor Executable|Gallery Editor Executable]]  
 and if you want to use the Python script click below    
 [[Filename Based Python script|Filename Based Python script]]
+
+# setting up the page
