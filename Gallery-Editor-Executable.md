@@ -36,7 +36,8 @@ Tag groups are to formatted as such:
 Example:   
 `Character:c`   
 `Meta:m`   
-> The preset name can have spaces, but the tags in it have to follow the same rules as the normal tag editor.  
+> The Group name can have spaces, but the tags in it have to follow the same rules as the normal tag editor.  
+>    - Group Names with spaces cannot be styled with css, Names with `_` instead of spaces will be able to be styled with css. 
 > You cannot have duplicate Group Names.   
 > You cannot have duplicate Group Labels. 
 > Tag presets are saved in the `FILES.json` that everyting else is saved in
