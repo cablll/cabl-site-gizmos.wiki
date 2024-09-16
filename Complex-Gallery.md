@@ -8,6 +8,8 @@ This repo is a way to host a image board style page on your site!
   - json editor that was built in godot
   - Filename based json file builder using a python script
 
+[[Gallery Editor Executable|Gallery Editor Executable]]
+
 
 # Json File generation
 ## Gallery Editor Executable
