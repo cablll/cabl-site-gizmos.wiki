@@ -25,7 +25,7 @@ FILES.txt will be writen to the given directory.
 ![image](https://github.com/user-attachments/assets/67dbe7be-4e62-488a-8f89-a522f8a9adb2)
 
 
-### Contents  
+### [Contents](https://github.com/cablll/Simple-Html-Image-Gallery/tree/main/Simple)  
 Gallery.css : The simple stylesheet setup to display the images in a grid.  
 Gallery.js : The code that will add the files to the display grid.   
 SettingUpGalleries.py : File that will generate a list of filenames in a given directory.   
