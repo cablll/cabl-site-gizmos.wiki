@@ -1,3 +1,6 @@
+if you want to use the Python script click below    
+[[Filename Based Python script|Filename Based Python script]]
+
 ## Gallery Editor Executable
 ![image](https://github.com/user-attachments/assets/33f323a3-a620-4c4c-a646-683c17abaeda)
   
