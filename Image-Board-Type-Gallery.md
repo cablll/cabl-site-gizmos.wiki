@@ -50,6 +50,7 @@ and if you want to use the Python script click below
 
 ### Setting the OnClick interaction for the images     
 All you need to do to change the interaction type for the images is to change the seccond value thats being passed into the `displayFiles` function,   
+    
 The default value interaction parings are:   
 0: nothing will happen on click   
 1: Open image in new tab on click   
