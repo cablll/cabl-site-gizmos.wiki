@@ -16,6 +16,12 @@ Probably the easiest way to generate the json file,
 dashes should only be used to set tag groups, use `_` to separate words in tags
 5) once You are satisfied with your changes click Save an you should be done setting up the directory.
 
+Clicking the `Show` Drop down menu will let you select which files you display,
+- all files 
+- files with no name set
+- files with no tags set
+- files with no description set
+
 ### Setting up Tag Presets and Tag Groups
 click the `Settings` button in the top right of the window.
 ![image](https://github.com/user-attachments/assets/2dee995f-c1bf-4a3f-ab16-0184c8a9e6d4)
