@@ -51,3 +51,23 @@ and if you want to use the Python script click below
 You can style the Tag groups by creating a css class with the name of the tag group and that style will be applied to the tab group.   
 ![image](https://github.com/user-attachments/assets/222bd146-e9bf-4f74-a7ca-202b425c56db)
 
+# the image viewer or whatever you call it   
+The image viewer is a optional sub-window on you gallery page that you can have show up when the user clicks on the images in the gallery.   
+![image](https://github.com/user-attachments/assets/e6def131-6658-4536-bfd3-7913ec728d2d)
+It Displays the Image, Name, Description, and tags of the image that the user clicked on.
+
+In order to enable the image viewer you need the following chunk of code or at least elements with the following ID's on your html document somewhere
+```
+
+<!-- this div will be what shows up when you click on images and you have it set to 2 in the display files function call -->
+        <div class="displayer" style="display: none;" id="displayer" > 
+          <input type="submit" value="Close" onclick="closeViewer()"><br> <!--Closes the viwer -->
+          <img id="Image" style="max-width: 95%; max-height: 85%; margin-left: 2.5%;" src=""> <!-- displays the image-->
+        <hr>
+          <h2 id="Name">Name</h2> <!-- displays the name of the file -->
+          <h3 id="Desc">DESC</h3> <!-- displays the description of the file -->
+          <h3 id="Tags">tags</h3> <!-- displays the tags of the file -->
+
+        </div>
+
+```
