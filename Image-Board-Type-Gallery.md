@@ -4,6 +4,7 @@ This repo is a way to host a image board style page on your site!
 - tagging system   
 - tagging groups
 - tag auto-propagation on the navigation bar 
+- optional Image Viewer thing
 - 2 ways to set up the File that the page reads to display all the images.
   - json editor that was built in godot
   - Filename based json file builder using a python script
