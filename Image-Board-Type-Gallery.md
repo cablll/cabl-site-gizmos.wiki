@@ -38,7 +38,7 @@ and if you want to use the Python script click below
 <!-- This div actually displays the images -->
   <div class="grid-container" id="ImgDisplayer"></div>
 <!-- this script actually calls the function that sets up everything, make shure its at the bottom of the page-->
-  <script> displayFiles('/Complex/Art') </script>
+  <script> displayFiles('/Complex/Art',0) </script>
 
 ```
 
