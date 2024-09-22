@@ -45,8 +45,16 @@ and if you want to use the Python script click below
 
 - The tags input will be where you put the tags to search, and thats where there go when you click them on the sidebar    
 - the TagList div will be where the tags from the json file will propogate    
-- The ImgDisplayer div will be where your images are actually being displayed.       
+- The ImgDisplayer div will be where your images are actually being displayed.  
 
+
+### Setting the OnClick interaction for the images     
+All you need to do to change the interaction type for the images is to change the seccond value thats being passed into the `displayFiles` function,   
+The default value interaction parings are:   
+0: nothing will happen on click   
+1: Open image in new tab on click   
+2: show the clicked inmage in the file viewer   
+3: calls an example function on click    
 
 You can style the Tag groups by creating a css class with the name of the tag group and that style will be applied to the tab group.   
 ![image](https://github.com/user-attachments/assets/222bd146-e9bf-4f74-a7ca-202b425c56db)
