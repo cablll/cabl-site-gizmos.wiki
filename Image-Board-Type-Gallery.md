@@ -7,10 +7,8 @@ This repo is a way to host a image board style page on your site!
 - 2 ways to set up the File that the page reads to display all the images.
   - json editor that was built in godot
   - Filename based json file builder using a python script
-### ToDo
-- file sorting options 
-  - no tags, no title, no description, ect.
-  - Auto tagging for file aspects (file type)
+
+
 
 # Json File generation
 The instructions for actuall making the json file are kinda long so if u want to use the Gallery Editor Executable click below
