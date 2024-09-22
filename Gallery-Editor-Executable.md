@@ -2,7 +2,7 @@ if you want to use the Python script click below
 [[Filename Based Python script|Filename Based Python script]]
 
 ## Gallery Editor Executable
-![image](https://github.com/user-attachments/assets/33f323a3-a620-4c4c-a646-683c17abaeda)
+![image](https://github.com/user-attachments/assets/3f72df23-80ba-42b7-9768-9a1d635a6fa3)
   
 Probably the easiest way to generate the json file, 
 1) Run `GalleryEditor.exe` and click the `Select Directory` button  
