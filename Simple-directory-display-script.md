@@ -29,6 +29,12 @@ FILES.txt will be writen to the given directory.
 Where ever  you want the gallery to display   
 ![image](https://github.com/user-attachments/assets/05e2cb84-4539-4768-ad7a-dcdbe7f76533)
 
+The Default interactions are:   
+```
+0: do nothing on click
+1: open in new tab on click
+3: trigger some kind of function on click.
+```
 
 ### [Contents](https://github.com/cablll/Simple-Html-Image-Gallery/tree/main/Simple)  
 Gallery.css : The simple stylesheet setup to display the images in a grid.  
