@@ -21,11 +21,13 @@ FILES.txt will be writen to the given directory.
 1) Put Gallery.css and Gallery.js wherever you want to put them for your particular website
 2) In the page you want to put the Gallery, put `<link href="[Path to Gallery.css]" rel="stylesheet" type="text/css" media="all">` in the header section of the page and put `<script type = "text/javascript" src="[Path to Gallery.js]" ></script>` in the script section of the header.
 3) put 
-> `<div class="grid-container"  id="pics"> </div>`    
-> `<script> displayFiles('[Filepath to a directory with a FILES.txt file in it]') </script>`   
+```
+<div class="grid-container"  id="pics"> </div>`    
+<script> displayFiles('[Filepath to a directory with a FILES.txt file in it]',"[name of container div as a string]",[type of interaction as a int]); </script>
+```   
  
 Where ever  you want the gallery to display   
-![image](https://github.com/user-attachments/assets/67dbe7be-4e62-488a-8f89-a522f8a9adb2)
+![image](https://github.com/user-attachments/assets/05e2cb84-4539-4768-ad7a-dcdbe7f76533)
 
 
 ### [Contents](https://github.com/cablll/Simple-Html-Image-Gallery/tree/main/Simple)  
