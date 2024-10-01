@@ -10,3 +10,4 @@ Welcome to the Simple-Html-Image-Gallery wiki!
 > [[Gallery Editor Executable|Gallery Editor Executable]] |  [[Filename Based Python script|Filename Based Python script]]   
 > included: a example webpage setup to show how to set it up, Tags, Tags search system,  python script and json gui editor built in godot
 
+**[[Theme Switcher|]]**
