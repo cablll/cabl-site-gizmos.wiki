@@ -11,3 +11,4 @@ Welcome to the Simple-Html-Image-Gallery wiki!
 > included: a example webpage setup to show how to set it up, Tags, Tags search system,  python script and json gui editor built in godot
 
 **[[Theme Switcher|Theme Switcher]]**
+> Lets u set up switching css stuff on your site so u can switch site themes and stuff
