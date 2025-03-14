@@ -45,6 +45,7 @@ and if you want to use the Python script click below
 
 - The tags input will be where you put the tags to search, and thats where there go when you click them on the sidebar    
 - the TagList div will be where the tags from the json file will propogate    
+- the CurrentPage span where the current batch(page) of images your looking at will be displayed
 - The ImgDisplayer div will be where your images are actually being displayed.  
 
 
